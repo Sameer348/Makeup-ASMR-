@@ -48,7 +48,7 @@ abstract class Mechanic {
   void up(int id);
   void tick(double dt) {}
 
-  /// Finishes the step without a gesture ("Do it for me").
+  /// Finishes the step without a gesture (the Finish button).
   void finish();
 
   static Mechanic of(StepDef s, GameData data) => switch (s.mechanic) {

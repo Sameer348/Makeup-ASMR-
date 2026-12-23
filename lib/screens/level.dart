@@ -244,7 +244,7 @@ class _LevelScreenState extends State<LevelScreen> {
                     RoundButton(Icons.close_rounded, 'Leave, your place is saved', onTap: () => Navigator.maybePop(context)),
 
                     Semantics(
-                      label: '${session.bonus} sparkles found',
+                      label: 'Sparkles found: ${session.bonus}',
                       excludeSemantics: true,
                       child: Container(
                         height: 40,
@@ -306,6 +306,8 @@ class _LevelScreenState extends State<LevelScreen> {
                           Expanded(
                             child: Semantics(
                               liveRegion: true,
+                              label: '$title. $hint',
+                              excludeSemantics: true,
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
@@ -318,7 +320,7 @@ class _LevelScreenState extends State<LevelScreen> {
                           ),
                           const SizedBox(width: 10),
                           Press(
-                            label: 'Do it for me',
+                            label: 'Finish this step',
                             onTap: () => _stage.currentState?.finishForMe(),
                             child: Container(
                               constraints: const BoxConstraints(minHeight: 48),
