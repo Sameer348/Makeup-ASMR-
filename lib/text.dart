@@ -1,0 +1,102 @@
+/// All player-facing text that is keyed by game data.
+const stepText = {
+  'foam': ('Cleansing foam', 'Rub the foam all over the face'),
+  'rinse': ('Rinse', 'Hold and move to wash the foam away'),
+  'steam': ('Warm steam', 'Hold and move to soften the skin'),
+  'pimples': ('Clear spots', 'Press and hold a spot, or pinch it'),
+  'pores': ('Pore brush', 'Rub the dots off the nose'),
+  'mask': ('Clay mask', 'Spread the mask over the face'),
+  'unmask': ('Peel the mask', 'Drag the mask off in one pull'),
+  'serum': ('Glow serum', 'Rub in the serum to calm the skin'),
+  'lashes': ('Old lashes', 'Drag the old lash strips away'),
+  'swab': ('Clean the eyes', 'Rub away the smudged mascara'),
+  'brows': ('Shape the brows', 'Drag each stray hair until it pops'),
+  'roller': ('Cool roller', 'Roll away the dark circles'),
+  'flakes': ('Dry skin', 'Drag each flake off the lips'),
+  'lipscrub': ('Sugar scrub', 'Rub the scrub over the lips'),
+  'lipwipe': ('Wipe clean', 'Wipe the lips until they are smooth'),
+  'balm': ('Lip balm', 'Glide the balm over the lips'),
+  'eardrops': ('Ear drops', 'Hold and move to fill the ear with bubbles'),
+  'wax': ('Ear wax', 'Drag each piece out gently'),
+  'earswab': ('Soft swab', 'Rub the ear until it is clean'),
+  'jewels': ('New jewellery', 'Drag each piece to its glowing ring'),
+  'food': ('Food bits', 'Drag the food out of the teeth'),
+  'scale': ('Clean the plaque', 'Rub the plaque off the gum line'),
+  'brush': ('Brush', 'Brush every tooth until it foams'),
+  'mouthrinse': ('Rinse', 'Hold and move to wash the foam away'),
+  'whiten': ('Whitening light', 'Move the light over the yellow teeth'),
+  'soak': ('Foot soak', 'Brush foam over the whole foot'),
+  'footrinse': ('Rinse', 'Hold and move to wash the foot'),
+  'pumice': ('Smooth the skin', 'Rub the rough patches away'),
+  'trim': ('Trim the nails', 'Press and hold each nail tip, or pinch it'),
+  'file': ('File the nails', 'Rub each nail until it is smooth'),
+  'polish': ('Nail polish', 'Paint every nail'),
+};
+
+const clientText = {'mira': 'Mira', 'zoya': 'Zoya', 'amara': 'Amara', 'daniel': 'Daniel', 'hana': 'Hana', 'rosa': 'Rosa', 'omar': 'Omar', 'freya': 'Freya', 'nia': 'Nia', 'kai': 'Kai'};
+
+/// Level id -> (problem, wish).
+const levelText = [
+  ('My skin broke out right before my first gallery show.', 'Something fresh and simple, please.'),
+  ('Long shifts have left my face so dull.', 'I just want to look awake again.'),
+  ('I fell asleep in my mascara. Twice.', 'Can you bring my eyes back?'),
+  ('Winter wind has been rough on my lips.', 'I would love a bold lip tonight.'),
+  ('I hear better with one ear than the other.', 'Clean me up for my sister\'s wedding.'),
+  ('I have a big smile and I have been hiding it.', 'Help me show it off.'),
+  ('I walked the whole coast trail in old boots.', 'My feet deserve a holiday.'),
+  ('These lash strips will not come off.', 'Let\'s start over with something softer.'),
+  ('Festival dust gets absolutely everywhere.', 'Make me look like I slept.'),
+  ('I have been saving these earrings for months.', 'Give me a look that matches them.'),
+  ('My skin is tired and my lips are worse.', 'I am giving a speech in an hour.'),
+  ('Dance rehearsals are hard on my toes.', 'Opening night is tomorrow.'),
+  ('Too much coffee, not enough mirrors.', 'I would like a photo I actually like.'),
+  ('My granddaughter did my makeup. It was brave.', 'Now I would like a second opinion.'),
+  ('I sing for a living and I need these ears.', 'Something golden for the stage.'),
+  ('I garden barefoot. You can probably tell.', 'Make me presentable for dinner.'),
+  ('Exams are over and my face knows it.', 'I want to celebrate properly.'),
+  ('I tasted every dish at the food market.', 'Now I need my smile back.'),
+  ('I just got off a very long flight.', 'Can you erase all fourteen hours?'),
+  ('It is my big night and nothing is ready.', 'Give me everything you have got.'),
+];
+
+const thanksText = ['I feel like myself again!', 'Oh, I love it!', 'You are a magician.', 'I can\'t stop looking!', 'Better than I imagined.'];
+
+const catText = {
+  'lipstick': 'Lips',
+  'shadow': 'Shadow',
+  'blush': 'Blush',
+  'liner': 'Liner',
+  'lashes': 'Lashes',
+  'hair': 'Hair',
+  'outfit': 'Outfit',
+  'earrings': 'Earrings',
+  'necklace': 'Necklace',
+  'glasses': 'Glasses',
+  'headwear': 'Headwear',
+  'background': 'Backdrop',
+};
+
+const _names = {
+  'blush_shadow': 'Rose dust',
+  'bun': 'Sleek bun',
+  'crop': 'Textured crop',
+  'pony': 'High ponytail',
+  'space': 'Space buns',
+  'curls': 'Shoulder curls',
+  'tee': 'Plain tee',
+  'turtle': 'Turtleneck',
+  'silk': 'Silk blouse',
+  'starry': 'Starry top',
+  'wrap': 'Wrap top',
+  'layers': 'Layered chains',
+  'round': 'Round frames',
+  'square': 'Square frames',
+  'cat': 'Cat eye',
+  'sun': 'Sunglasses',
+  'band': 'Bow headband',
+  'flowers': 'Flower crown',
+  'dusk': 'City dusk',
+  'night': 'Night lights',
+};
+
+String itemName(String id) => _names[id] ?? '${id[0].toUpperCase()}${id.substring(1)}';

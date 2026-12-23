@@ -1,0 +1,317 @@
+{
+ "foam": {
+  "stage": "face",
+  "mechanic": "rub",
+  "tool": "foambrush",
+  "adds": "foam",
+  "clears": [],
+  "spots": null,
+  "sound": "foam"
+ },
+ "rinse": {
+  "stage": "face",
+  "mechanic": "spray",
+  "tool": "nozzle",
+  "adds": null,
+  "clears": [
+   "foam",
+   "grime"
+  ],
+  "spots": null,
+  "sound": "spray"
+ },
+ "steam": {
+  "stage": "face",
+  "mechanic": "spray",
+  "tool": "steamer",
+  "adds": "dew",
+  "clears": [
+   "dull"
+  ],
+  "spots": null,
+  "sound": "steam"
+ },
+ "pimples": {
+  "stage": "face",
+  "mechanic": "squeeze",
+  "tool": "loop",
+  "adds": null,
+  "clears": [],
+  "spots": "pimples",
+  "sound": "pop"
+ },
+ "pores": {
+  "stage": "face",
+  "mechanic": "rub",
+  "tool": "porebrush",
+  "adds": null,
+  "clears": [
+   "blackheads"
+  ],
+  "spots": null,
+  "sound": "scrub"
+ },
+ "mask": {
+  "stage": "face",
+  "mechanic": "rub",
+  "tool": "maskbrush",
+  "adds": "clay",
+  "clears": [
+   "dew"
+  ],
+  "spots": null,
+  "sound": "cream"
+ },
+ "unmask": {
+  "stage": "face",
+  "mechanic": "peel",
+  "tool": null,
+  "adds": null,
+  "clears": [
+   "clay"
+  ],
+  "spots": null,
+  "sound": "peel"
+ },
+ "serum": {
+  "stage": "face",
+  "mechanic": "rub",
+  "tool": "dropper",
+  "adds": "glow",
+  "clears": [
+   "redness"
+  ],
+  "spots": null,
+  "sound": "cream"
+ },
+ "lashes": {
+  "stage": "eyes",
+  "mechanic": "peel_spots",
+  "tool": "tweezers",
+  "adds": null,
+  "clears": [],
+  "spots": "strips",
+  "sound": "peel"
+ },
+ "swab": {
+  "stage": "eyes",
+  "mechanic": "rub",
+  "tool": "swab",
+  "adds": null,
+  "clears": [
+   "smudge"
+  ],
+  "spots": null,
+  "sound": "swab"
+ },
+ "brows": {
+  "stage": "eyes",
+  "mechanic": "pluck",
+  "tool": "tweezers",
+  "adds": null,
+  "clears": [],
+  "spots": "strays",
+  "sound": "pluck"
+ },
+ "roller": {
+  "stage": "eyes",
+  "mechanic": "rub",
+  "tool": "roller",
+  "adds": null,
+  "clears": [
+   "circles"
+  ],
+  "spots": null,
+  "sound": "cream"
+ },
+ "flakes": {
+  "stage": "lips",
+  "mechanic": "peel_spots",
+  "tool": "tweezers",
+  "adds": null,
+  "clears": [],
+  "spots": "flakes",
+  "sound": "peel"
+ },
+ "lipscrub": {
+  "stage": "lips",
+  "mechanic": "rub",
+  "tool": "spoon",
+  "adds": "lipscrub",
+  "clears": [],
+  "spots": null,
+  "sound": "scrub"
+ },
+ "lipwipe": {
+  "stage": "lips",
+  "mechanic": "rub",
+  "tool": "pad",
+  "adds": null,
+  "clears": [
+   "lipscrub",
+   "chapped"
+  ],
+  "spots": null,
+  "sound": "swab"
+ },
+ "balm": {
+  "stage": "lips",
+  "mechanic": "rub",
+  "tool": "balm",
+  "adds": "gloss",
+  "clears": [],
+  "spots": null,
+  "sound": "cream"
+ },
+ "eardrops": {
+  "stage": "ear",
+  "mechanic": "spray",
+  "tool": "dropper",
+  "adds": "bubbles",
+  "clears": [],
+  "spots": null,
+  "sound": "foam"
+ },
+ "wax": {
+  "stage": "ear",
+  "mechanic": "pluck",
+  "tool": "tweezers",
+  "adds": null,
+  "clears": [],
+  "spots": "wax",
+  "sound": "pluck"
+ },
+ "earswab": {
+  "stage": "ear",
+  "mechanic": "rub",
+  "tool": "swab",
+  "adds": null,
+  "clears": [
+   "bubbles",
+   "eargrime"
+  ],
+  "spots": null,
+  "sound": "swab"
+ },
+ "jewels": {
+  "stage": "ear",
+  "mechanic": "place",
+  "tool": null,
+  "adds": null,
+  "clears": [],
+  "spots": "jewels",
+  "sound": "click"
+ },
+ "food": {
+  "stage": "teeth",
+  "mechanic": "pluck",
+  "tool": "tweezers",
+  "adds": null,
+  "clears": [],
+  "spots": "food",
+  "sound": "pluck"
+ },
+ "scale": {
+  "stage": "teeth",
+  "mechanic": "rub",
+  "tool": "scaler",
+  "adds": null,
+  "clears": [
+   "tartar"
+  ],
+  "spots": null,
+  "sound": "scrape"
+ },
+ "brush": {
+  "stage": "teeth",
+  "mechanic": "rub",
+  "tool": "toothbrush",
+  "adds": "toothfoam",
+  "clears": [],
+  "spots": null,
+  "sound": "brush"
+ },
+ "mouthrinse": {
+  "stage": "teeth",
+  "mechanic": "spray",
+  "tool": "nozzle",
+  "adds": null,
+  "clears": [
+   "toothfoam"
+  ],
+  "spots": null,
+  "sound": "spray"
+ },
+ "whiten": {
+  "stage": "teeth",
+  "mechanic": "rub",
+  "tool": "light",
+  "adds": null,
+  "clears": [
+   "yellow"
+  ],
+  "spots": null,
+  "sound": "hum"
+ },
+ "soak": {
+  "stage": "feet",
+  "mechanic": "rub",
+  "tool": "footbrush",
+  "adds": "footfoam",
+  "clears": [],
+  "spots": null,
+  "sound": "foam"
+ },
+ "footrinse": {
+  "stage": "feet",
+  "mechanic": "spray",
+  "tool": "nozzle",
+  "adds": null,
+  "clears": [
+   "footfoam",
+   "feetgrime"
+  ],
+  "spots": null,
+  "sound": "spray"
+ },
+ "pumice": {
+  "stage": "feet",
+  "mechanic": "rub",
+  "tool": "pumice",
+  "adds": null,
+  "clears": [
+   "callus"
+  ],
+  "spots": null,
+  "sound": "scrape"
+ },
+ "trim": {
+  "stage": "feet",
+  "mechanic": "squeeze",
+  "tool": "clipper",
+  "adds": null,
+  "clears": [],
+  "spots": "nailtips",
+  "sound": "clip"
+ },
+ "file": {
+  "stage": "feet",
+  "mechanic": "rub",
+  "tool": "file",
+  "adds": null,
+  "clears": [
+   "roughnail"
+  ],
+  "spots": null,
+  "sound": "scrape"
+ },
+ "polish": {
+  "stage": "feet",
+  "mechanic": "paint",
+  "tool": "polish",
+  "adds": "polish",
+  "clears": [],
+  "spots": null,
+  "sound": "cream"
+ }
+}

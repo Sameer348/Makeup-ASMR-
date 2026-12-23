@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "client": "mira",
+  "hair": "bun",
+  "steps": [
+   "foam",
+   "rinse",
+   "pimples",
+   "serum"
+  ]
+ },
+ {
+  "id": 2,
+  "client": "daniel",
+  "hair": "crop",
+  "steps": [
+   "steam",
+   "pores",
+   "mask",
+   "unmask"
+  ]
+ },
+ {
+  "id": 3,
+  "client": "hana",
+  "hair": "bob",
+  "steps": [
+   "swab",
+   "roller",
+   "brows",
+   "balm"
+  ]
+ },
+ {
+  "id": 4,
+  "client": "amara",
+  "hair": "curls",
+  "steps": [
+   "flakes",
+   "lipscrub",
+   "lipwipe",
+   "balm"
+  ]
+ },
+ {
+  "id": 5,
+  "client": "omar",
+  "hair": "quiff",
+  "steps": [
+   "eardrops",
+   "wax",
+   "earswab",
+   "steam",
+   "pores"
+  ]
+ },
+ {
+  "id": 6,
+  "client": "zoya",
+  "hair": "braid",
+  "steps": [
+   "food",
+   "scale",
+   "brush",
+   "mouthrinse",
+   "serum"
+  ]
+ },
+ {
+  "id": 7,
+  "client": "rosa",
+  "hair": "waves",
+  "steps": [
+   "soak",
+   "footrinse",
+   "pumice",
+   "polish",
+   "roller"
+  ]
+ },
+ {
+  "id": 8,
+  "client": "freya",
+  "hair": "pony",
+  "steps": [
+   "lashes",
+   "swab",
+   "brows",
+   "mask",
+   "unmask"
+  ]
+ },
+ {
+  "id": 9,
+  "client": "kai",
+  "hair": "pixie",
+  "steps": [
+   "foam",
+   "rinse",
+   "pores",
+   "brows",
+   "lipwipe"
+  ]
+ },
+ {
+  "id": 10,
+  "client": "nia",
+  "hair": "afro",
+  "steps": [
+   "wax",
+   "earswab",
+   "jewels",
+   "pimples",
+   "serum"
+  ]
+ },
+ {
+  "id": 11,
+  "client": "mira",
+  "hair": "straight",
+  "steps": [
+   "steam",
+   "mask",
+   "unmask",
+   "flakes",
+   "lipwipe",
+   "balm"
+  ]
+ },
+ {
+  "id": 12,
+  "client": "zoya",
+  "hair": "waves",
+  "steps": [
+   "footrinse",
+   "trim",
+   "file",
+   "polish",
+   "foam",
+   "rinse"
+  ]
+ },
+ {
+  "id": 13,
+  "client": "daniel",
+  "hair": "quiff",
+  "steps": [
+   "food",
+   "brush",
+   "mouthrinse",
+   "whiten",
+   "pimples",
+   "serum"
+  ]
+ },
+ {
+  "id": 14,
+  "client": "rosa",
+  "hair": "bob",
+  "steps": [
+   "lashes",
+   "swab",
+   "roller",
+   "foam",
+   "rinse",
+   "serum"
+  ]
+ },
+ {
+  "id": 15,
+  "client": "amara",
+  "hair": "braid",
+  "steps": [
+   "eardrops",
+   "wax",
+   "earswab",
+   "jewels",
+   "brows",
+   "roller"
+  ]
+ },
+ {
+  "id": 16,
+  "client": "omar",
+  "hair": "crop",
+  "steps": [
+   "soak",
+   "footrinse",
+   "pumice",
+   "trim",
+   "file",
+   "steam",
+   "pores"
+  ]
+ },
+ {
+  "id": 17,
+  "client": "hana",
+  "hair": "space",
+  "steps": [
+   "pimples",
+   "foam",
+   "rinse",
+   "mask",
+   "unmask",
+   "swab",
+   "brows"
+  ]
+ },
+ {
+  "id": 18,
+  "client": "kai",
+  "hair": "curls",
+  "steps": [
+   "food",
+   "scale",
+   "brush",
+   "mouthrinse",
+   "whiten",
+   "flakes",
+   "balm"
+  ]
+ },
+ {
+  "id": 19,
+  "client": "freya",
+  "hair": "straight",
+  "steps": [
+   "lashes",
+   "swab",
+   "roller",
+   "flakes",
+   "lipscrub",
+   "lipwipe",
+   "balm"
+  ]
+ },
+ {
+  "id": 20,
+  "client": "nia",
+  "hair": "waves",
+  "steps": [
+   "foam",
+   "rinse",
+   "steam",
+   "pimples",
+   "mask",
+   "unmask",
+   "serum"
+  ]
+ }
+]

@@ -1,0 +1,442 @@
+{
+ "lipstick": [
+  {
+   "id": "rosewood",
+   "color": "#A8434B",
+   "price": 0
+  },
+  {
+   "id": "coral",
+   "color": "#E2604C",
+   "price": 0
+  },
+  {
+   "id": "nude",
+   "color": "#C98068",
+   "price": 0
+  },
+  {
+   "id": "crimson",
+   "color": "#BE1E2D",
+   "price": 0
+  },
+  {
+   "id": "berry",
+   "color": "#8C2450",
+   "price": 40
+  },
+  {
+   "id": "plum",
+   "color": "#5E1F45",
+   "price": 40
+  },
+  {
+   "id": "peach",
+   "color": "#F0896B",
+   "price": 50
+  },
+  {
+   "id": "brick",
+   "color": "#96352A",
+   "price": 50
+  },
+  {
+   "id": "mauve",
+   "color": "#A8667E",
+   "price": 60
+  },
+  {
+   "id": "fuchsia",
+   "color": "#D02A78",
+   "price": 70
+  },
+  {
+   "id": "cocoa",
+   "color": "#6B352B",
+   "price": 70
+  },
+  {
+   "id": "wine",
+   "color": "#6E1027",
+   "price": 90
+  }
+ ],
+ "shadow": [
+  {
+   "id": "sand",
+   "color": "#C99B72",
+   "price": 0
+  },
+  {
+   "id": "copper",
+   "color": "#B5613A",
+   "price": 0
+  },
+  {
+   "id": "mocha",
+   "color": "#6E4331",
+   "price": 0
+  },
+  {
+   "id": "blush_shadow",
+   "color": "#D98A86",
+   "price": 0
+  },
+  {
+   "id": "gold",
+   "color": "#D9A03A",
+   "price": 40
+  },
+  {
+   "id": "aubergine",
+   "color": "#5A2648",
+   "price": 40
+  },
+  {
+   "id": "emerald",
+   "color": "#1F7A62",
+   "price": 50
+  },
+  {
+   "id": "sapphire",
+   "color": "#2B4F9A",
+   "price": 50
+  },
+  {
+   "id": "teal",
+   "color": "#22808A",
+   "price": 60
+  },
+  {
+   "id": "lilac",
+   "color": "#9A78BE",
+   "price": 70
+  },
+  {
+   "id": "smoke",
+   "color": "#3A3338",
+   "price": 70
+  },
+  {
+   "id": "sunset",
+   "color": "#E0633A",
+   "price": 90
+  }
+ ],
+ "blush": [
+  {
+   "id": "petal",
+   "color": "#E88A8A",
+   "price": 0
+  },
+  {
+   "id": "apricot",
+   "color": "#EE8A5E",
+   "price": 0
+  },
+  {
+   "id": "rose",
+   "color": "#D65A6E",
+   "price": 0
+  },
+  {
+   "id": "terracotta",
+   "color": "#BC5238",
+   "price": 30
+  },
+  {
+   "id": "raspberry",
+   "color": "#B82E56",
+   "price": 40
+  },
+  {
+   "id": "melon",
+   "color": "#F27563",
+   "price": 50
+  },
+  {
+   "id": "bronze",
+   "color": "#A8643A",
+   "price": 50
+  },
+  {
+   "id": "orchid",
+   "color": "#C0609A",
+   "price": 70
+  }
+ ],
+ "liner": [
+  {
+   "id": "classic",
+   "price": 0
+  },
+  {
+   "id": "wing",
+   "price": 0
+  },
+  {
+   "id": "soft",
+   "price": 0
+  },
+  {
+   "id": "bold",
+   "price": 50
+  },
+  {
+   "id": "double",
+   "price": 70
+  },
+  {
+   "id": "graphic",
+   "price": 90
+  }
+ ],
+ "lashes": [
+  {
+   "id": "natural",
+   "price": 0
+  },
+  {
+   "id": "doll",
+   "price": 0
+  },
+  {
+   "id": "cat",
+   "price": 40
+  },
+  {
+   "id": "wispy",
+   "price": 50
+  },
+  {
+   "id": "volume",
+   "price": 70
+  },
+  {
+   "id": "glam",
+   "price": 90
+  }
+ ],
+ "hair": [
+  {
+   "id": "bun",
+   "price": 0
+  },
+  {
+   "id": "straight",
+   "price": 0
+  },
+  {
+   "id": "crop",
+   "price": 0
+  },
+  {
+   "id": "waves",
+   "price": 0
+  },
+  {
+   "id": "bob",
+   "price": 50
+  },
+  {
+   "id": "quiff",
+   "price": 50
+  },
+  {
+   "id": "pixie",
+   "price": 60
+  },
+  {
+   "id": "pony",
+   "price": 60
+  },
+  {
+   "id": "curls",
+   "price": 80
+  },
+  {
+   "id": "braid",
+   "price": 90
+  },
+  {
+   "id": "space",
+   "price": 100
+  },
+  {
+   "id": "afro",
+   "price": 100
+  }
+ ],
+ "outfit": [
+  {
+   "id": "tee",
+   "price": 0
+  },
+  {
+   "id": "shirt",
+   "price": 0
+  },
+  {
+   "id": "turtle",
+   "price": 0
+  },
+  {
+   "id": "kurta",
+   "price": 0
+  },
+  {
+   "id": "hoodie",
+   "price": 60
+  },
+  {
+   "id": "denim",
+   "price": 60
+  },
+  {
+   "id": "knit",
+   "price": 80
+  },
+  {
+   "id": "floral",
+   "price": 80
+  },
+  {
+   "id": "blazer",
+   "price": 100
+  },
+  {
+   "id": "wrap",
+   "price": 110
+  },
+  {
+   "id": "silk",
+   "price": 120
+  },
+  {
+   "id": "starry",
+   "price": 140
+  }
+ ],
+ "earrings": [
+  {
+   "id": "stud",
+   "price": 0
+  },
+  {
+   "id": "hoop",
+   "price": 0
+  },
+  {
+   "id": "pearl",
+   "price": 40
+  },
+  {
+   "id": "drop",
+   "price": 60
+  },
+  {
+   "id": "star",
+   "price": 70
+  },
+  {
+   "id": "jhumka",
+   "price": 90
+  }
+ ],
+ "necklace": [
+  {
+   "id": "pendant",
+   "price": 0
+  },
+  {
+   "id": "pearls",
+   "price": 40
+  },
+  {
+   "id": "choker",
+   "price": 50
+  },
+  {
+   "id": "beads",
+   "price": 60
+  },
+  {
+   "id": "layers",
+   "price": 80
+  },
+  {
+   "id": "statement",
+   "price": 100
+  }
+ ],
+ "glasses": [
+  {
+   "id": "round",
+   "price": 0
+  },
+  {
+   "id": "square",
+   "price": 40
+  },
+  {
+   "id": "cat",
+   "price": 60
+  },
+  {
+   "id": "sun",
+   "price": 80
+  }
+ ],
+ "headwear": [
+  {
+   "id": "band",
+   "price": 0
+  },
+  {
+   "id": "beret",
+   "price": 60
+  },
+  {
+   "id": "flowers",
+   "price": 90
+  },
+  {
+   "id": "tiara",
+   "price": 140
+  }
+ ],
+ "background": [
+  {
+   "id": "salon",
+   "price": 0
+  },
+  {
+   "id": "studio",
+   "price": 0
+  },
+  {
+   "id": "garden",
+   "price": 0
+  },
+  {
+   "id": "beach",
+   "price": 50
+  },
+  {
+   "id": "library",
+   "price": 60
+  },
+  {
+   "id": "dusk",
+   "price": 80
+  },
+  {
+   "id": "night",
+   "price": 100
+  },
+  {
+   "id": "festival",
+   "price": 120
+  }
+ ]
+}
