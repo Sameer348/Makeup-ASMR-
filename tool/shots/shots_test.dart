@@ -25,9 +25,9 @@ final out = Platform.environment['SHOTS'] ?? 'build/shots';
 final size = switch (Platform.environment['SIZE']) {
   'small' => const Size(320, 568),
   'tablet' => const Size(834, 1194),
-  // Store sizes: 1080x2160, 1320x2868 and 2064x2752 pixels.
+  // Store sizes: 1080x2160, 1206x2622 and 2064x2752 pixels.
   'play' => const Size(360, 720),
-  'iphone' => const Size(440, 956),
+  'iphone' => const Size(402, 874),
   'ipad' => const Size(1032, 1376),
   _ => const Size(402, 874),
 };
